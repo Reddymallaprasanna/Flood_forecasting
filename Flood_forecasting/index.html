@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Flood Prediction</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#eef2f7;
+text-align:center;
+margin-top:100px;
+}
+
+form{
+background:white;
+display:inline-block;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input{
+padding:10px;
+margin:10px;
+width:220px;
+}
+
+button{
+padding:10px 20px;
+background:#007BFF;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Flood Risk Prediction System</h2>
+
+<form method="POST">
+
+<input type="text" name="state" placeholder="Enter State Name" required>
+
+<br>
+
+<input type="number" name="year" placeholder="Enter Year" required>
+
+<br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+</body>
+</html>
